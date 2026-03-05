@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Training checkpoints (contain optimizer state, redundant with final adapter)
+qwen3.5-0.8b-korean-lora/checkpoint-*/
